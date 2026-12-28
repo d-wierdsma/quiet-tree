@@ -1,0 +1,30 @@
+{
+  "name": "quiet-tree",
+  "version": "1.0.0",
+  "description": "QuietTree — interactive silence-powered growing tree noise meter",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "^0.1.0-beta.23",
+    "@ui-sdk/react": "^0.1.0-beta.23",
+    "express": "^4.21.2",
+    "lucide-react": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.4.6"
+  }
+}
